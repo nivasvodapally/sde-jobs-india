@@ -1,6 +1,6 @@
 {
-  "updated": "28 Nov 2026, 09:08 AM IST",
-  "count": 31,
+  "updated": "29 Nov 2026, 09:03 AM IST",
+  "count": 25,
   "jobs": [
     {
       "title": "Software Development Engineer",
@@ -190,17 +190,6 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Software Engineer II",
-      "company": "HERE Technologies",
-      "location": "Mumbai Metropolitan Region",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-here-technologies-4494166282",
-      "posted": "Recently",
-      "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
       "title": "Python Backend Engineer",
       "company": "Hitachi Solutions India Pvt Ltd",
       "location": "Pune Division, Maharashtra, India",
@@ -278,66 +267,11 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Software Development Engineer II, Seller Partner Services Tech",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-seller-partner-services-tech-at-amazon-4471646111",
-      "posted": "Recently",
-      "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Cloud Native Full stack Java Developer",
-      "company": "SAP Fioneer",
-      "location": "Pune Division, Maharashtra, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/cloud-native-full-stack-java-developer-at-sap-fioneer-4483887085",
-      "posted": "Recently",
-      "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer II",
-      "company": "Mastercard",
-      "location": "Pune Division, Maharashtra, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-mastercard-4440190381",
-      "posted": "Recently",
-      "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Java Back End Developer",
-      "company": "BNP Paribas",
-      "location": "Bengaluru, Karnataka, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/java-back-end-developer-at-bnp-paribas-4490589859",
-      "posted": "Recently",
-      "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer",
-      "company": "Bajaj Finserv",
-      "location": "Pune Division, Maharashtra, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-at-bajaj-finserv-4485914223",
-      "posted": "Recently",
-      "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Fullstack Java With Angular-Software Engineer II",
-      "company": "Deloitte",
+      "title": "Full Stack Dev (Angular + C#) 3-6 Y",
+      "company": "Siemens",
       "location": "Chennai, Tamil Nadu, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/fullstack-java-with-angular-software-engineer-ii-at-deloitte-4424676269",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-dev-angular-%2B-c%23-3-6-y-at-siemens-4489585806",
       "posted": "Recently",
       "level": "mid",
       "type": "Full-time",
