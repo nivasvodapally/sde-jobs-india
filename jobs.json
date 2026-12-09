@@ -1,6 +1,6 @@
 {
-  "updated": "08 Dec 2026, 12:05 PM IST",
-  "count": 32,
+  "updated": "09 Dec 2026, 01:13 PM IST",
+  "count": 28,
   "jobs": [
     {
       "title": "Software Development Engineer",
@@ -300,17 +300,6 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Full Stack Developer in Chennai, Delhi, Bangalore, Kolkata, Mumbai",
-      "company": "HONHR",
-      "location": "Chennai, Tamil Nadu, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-in-chennai-delhi-bangalore-kolkata-mumbai-at-honhr-4499216109",
-      "posted": "Recently",
-      "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
       "title": "Java Back End Developer",
       "company": "BNP Paribas",
       "location": "Bengaluru, Karnataka, India",
@@ -318,39 +307,6 @@
       "url": "https://in.linkedin.com/jobs/view/java-back-end-developer-at-bnp-paribas-4490589859",
       "posted": "Recently",
       "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer III - Python Developer",
-      "company": "JPMorganChase",
-      "location": "Mumbai, Maharashtra, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-python-developer-at-jpmorganchase-4498287477",
-      "posted": "Recently",
-      "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Fullstack Java With Angular-Software Engineer II",
-      "company": "Deloitte",
-      "location": "Chennai, Tamil Nadu, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/fullstack-java-with-angular-software-engineer-ii-at-deloitte-4424676269",
-      "posted": "Recently",
-      "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer/Senior Software Engineer [Java/JEE]",
-      "company": "Citrus Informatics (India) Pvt Ltd",
-      "location": "Kochi, Kerala, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-senior-software-engineer-java-jee-at-citrus-informatics-india-pvt-ltd-4404798296",
-      "posted": "Recently",
-      "level": "senior",
       "type": "Full-time",
       "source": "LinkedIn"
     }
