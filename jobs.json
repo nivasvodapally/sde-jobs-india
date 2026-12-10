@@ -1,6 +1,6 @@
 {
-  "updated": "09 Dec 2026, 01:13 PM IST",
-  "count": 28,
+  "updated": "10 Dec 2026, 03:42 PM IST",
+  "count": 31,
   "jobs": [
     {
       "title": "Software Development Engineer",
@@ -168,22 +168,11 @@
       "source": "Adobe Careers"
     },
     {
-      "title": "Software Engineer III - Java AWS",
+      "title": "Software Engineer III - Python Developer",
       "company": "JPMorganChase",
-      "location": "Hyderabad, Telangana, India",
+      "location": "Mumbai, Maharashtra, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-aws-at-jpmorganchase-4498288449",
-      "posted": "Recently",
-      "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer III ( Java, AWS, SQL)",
-      "company": "JPMorganChase",
-      "location": "Hyderabad, Telangana, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-aws-sql-at-jpmorganchase-4490584194",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-python-developer-at-jpmorganchase-4498287477",
       "posted": "Recently",
       "level": "mid",
       "type": "Full-time",
@@ -206,6 +195,17 @@
       "location": "Chennai, Tamil Nadu, India",
       "description": "",
       "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-amazon-now-tez-at-amazon-4490760961",
+      "posted": "Recently",
+      "level": "entry",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Java Full Stack Engineer ||",
+      "company": "Vanguard India",
+      "location": "Hyderabad, Telangana, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/java-full-stack-engineer-at-vanguard-india-4499652357",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
@@ -245,6 +245,17 @@
       "source": "LinkedIn"
     },
     {
+      "title": "Software Engineer III - Java Full Stack",
+      "company": "JPMorganChase",
+      "location": "Bengaluru, Karnataka, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-full-stack-at-jpmorganchase-4485302230",
+      "posted": "Recently",
+      "level": "mid",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
       "title": "Developer II - Software Engineering (Java Developer)",
       "company": "UST",
       "location": "Trivandrum, Kerala, India",
@@ -263,17 +274,6 @@
       "url": "https://in.linkedin.com/jobs/view/software-engineer-backend-services-at-truveta-4434639696",
       "posted": "Recently",
       "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer II",
-      "company": "Mastercard",
-      "location": "Pune Division, Maharashtra, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-mastercard-4440190381",
-      "posted": "Recently",
-      "level": "mid",
       "type": "Full-time",
       "source": "LinkedIn"
     },
@@ -300,11 +300,44 @@
       "source": "LinkedIn"
     },
     {
+      "title": "Full Stack Java Developer",
+      "company": "Siemens Healthineers",
+      "location": "Pune District, Maharashtra, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-java-developer-at-siemens-healthineers-4498372686",
+      "posted": "Recently",
+      "level": "entry",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Software Engineer II",
+      "company": "Mastercard",
+      "location": "Pune Division, Maharashtra, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-at-mastercard-4440190381",
+      "posted": "Recently",
+      "level": "mid",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
       "title": "Java Back End Developer",
       "company": "BNP Paribas",
       "location": "Bengaluru, Karnataka, India",
       "description": "",
       "url": "https://in.linkedin.com/jobs/view/java-back-end-developer-at-bnp-paribas-4490589859",
+      "posted": "Recently",
+      "level": "entry",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Full Stack Developer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+      "company": "HONHR",
+      "location": "Chennai, Tamil Nadu, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216109",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
