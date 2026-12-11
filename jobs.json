@@ -1,6 +1,6 @@
 {
-  "updated": "10 Dec 2026, 03:42 PM IST",
-  "count": 31,
+  "updated": "11 Dec 2026, 04:51 PM IST",
+  "count": 30,
   "jobs": [
     {
       "title": "Software Development Engineer",
@@ -256,6 +256,17 @@
       "source": "LinkedIn"
     },
     {
+      "title": "Java Full Stack Engineer ||",
+      "company": "Vanguard",
+      "location": "Hyderabad, Telangana, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/java-full-stack-engineer-at-vanguard-4500860706",
+      "posted": "Recently",
+      "level": "entry",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
       "title": "Developer II - Software Engineering (Java Developer)",
       "company": "UST",
       "location": "Trivandrum, Kerala, India",
@@ -263,17 +274,6 @@
       "url": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-java-developer-at-ust-4473617721",
       "posted": "Recently",
       "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer - Backend Services",
-      "company": "Truveta",
-      "location": "Hyderabad, Telangana, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-backend-services-at-truveta-4434639696",
-      "posted": "Recently",
-      "level": "entry",
       "type": "Full-time",
       "source": "LinkedIn"
     },
@@ -294,17 +294,6 @@
       "location": "Pune Division, Maharashtra, India",
       "description": "",
       "url": "https://in.linkedin.com/jobs/view/cloud-native-full-stack-java-developer-at-sap-fioneer-4483887085",
-      "posted": "Recently",
-      "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Full Stack Java Developer",
-      "company": "Siemens Healthineers",
-      "location": "Pune District, Maharashtra, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-java-developer-at-siemens-healthineers-4498372686",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
@@ -333,11 +322,11 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Full Stack Developer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
-      "company": "HONHR",
-      "location": "Chennai, Tamil Nadu, India",
+      "title": "Backend Java Developer",
+      "company": "Energasia",
+      "location": "Delhi, Delhi, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/full-stack-developer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4499216109",
+      "url": "https://in.linkedin.com/jobs/view/backend-java-developer-at-energasia-4495747881",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
