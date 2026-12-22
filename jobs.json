@@ -1,5 +1,5 @@
 {
-  "updated": "21 Dec 2026, 07:37 AM IST",
+  "updated": "22 Dec 2026, 07:45 AM IST",
   "count": 29,
   "jobs": [
     {
@@ -168,22 +168,11 @@
       "source": "Adobe Careers"
     },
     {
-      "title": "Software Engineer II - Java",
+      "title": "Software Engineer III Java Springboot AWS",
       "company": "JPMorganChase",
-      "location": "Mumbai, Maharashtra, India",
+      "location": "Bengaluru, Karnataka, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-ii-java-at-jpmorganchase-4504367305",
-      "posted": "Recently",
-      "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Engineer III ( Java, AWS, SQL)",
-      "company": "JPMorganChase",
-      "location": "Hyderabad, Telangana, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-aws-sql-at-jpmorganchase-4490584194",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-springboot-aws-at-jpmorganchase-4504362439",
       "posted": "Recently",
       "level": "mid",
       "type": "Full-time",
@@ -245,22 +234,22 @@
       "source": "LinkedIn"
     },
     {
+      "title": "Software Engineer III Java, AWS, Agentic AI;",
+      "company": "JPMorganChase",
+      "location": "Hyderabad, Telangana, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-aws-agentic-ai-at-jpmorganchase-4502711538",
+      "posted": "Recently",
+      "level": "mid",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
       "title": "Java Software Engineer",
       "company": "Home Credit India",
       "location": "Gurugram, Haryana, India",
       "description": "",
       "url": "https://in.linkedin.com/jobs/view/java-software-engineer-at-home-credit-india-4495468601",
-      "posted": "Recently",
-      "level": "entry",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Java Full Stack Engineer ||",
-      "company": "Vanguard",
-      "location": "Hyderabad, Telangana, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/java-full-stack-engineer-at-vanguard-4500860706",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
@@ -274,6 +263,17 @@
       "url": "https://in.linkedin.com/jobs/view/developer-ii-software-engineering-java-developer-at-ust-4473617721",
       "posted": "Recently",
       "level": "mid",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Software Engineer - Backend Services",
+      "company": "Truveta",
+      "location": "Hyderabad, Telangana, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-backend-services-at-truveta-4434639696",
+      "posted": "Recently",
+      "level": "entry",
       "type": "Full-time",
       "source": "LinkedIn"
     },
