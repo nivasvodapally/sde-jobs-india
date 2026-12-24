@@ -1,6 +1,6 @@
 {
-  "updated": "23 Dec 2026, 07:36 AM IST",
-  "count": 32,
+  "updated": "24 Dec 2026, 07:41 AM IST",
+  "count": 34,
   "jobs": [
     {
       "title": "Software Development Engineer",
@@ -179,6 +179,17 @@
       "source": "LinkedIn"
     },
     {
+      "title": "Software Engineer III - Java",
+      "company": "JPMorganChase",
+      "location": "Bengaluru, Karnataka, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-at-jpmorganchase-4505929481",
+      "posted": "Recently",
+      "level": "mid",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
       "title": "Python Backend Engineer",
       "company": "Hitachi Solutions India Pvt Ltd",
       "location": "Pune Division, Maharashtra, India",
@@ -267,33 +278,22 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Software Engineer III - Java Full Stack",
-      "company": "JPMorganChase",
+      "title": "Software Development Engineer II, Seller Partner Services Tech",
+      "company": "Amazon",
       "location": "Bengaluru, Karnataka, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-full-stack-at-jpmorganchase-4485302230",
-      "posted": "Recently",
-      "level": "mid",
-      "type": "Full-time",
-      "source": "LinkedIn"
-    },
-    {
-      "title": "Software Development Engineer, Alexa Connections",
-      "company": "Amazon",
-      "location": "Chennai, Tamil Nadu, India",
-      "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-alexa-connections-at-amazon-4485217407",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-seller-partner-services-tech-at-amazon-4471646111",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
       "source": "LinkedIn"
     },
     {
-      "title": "Software Development Engineer II, Seller Partner Services Tech",
-      "company": "Amazon",
-      "location": "Bengaluru, Karnataka, India",
+      "title": "Cloud Native Full stack Java Developer",
+      "company": "SAP Fioneer",
+      "location": "Pune Division, Maharashtra, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-ii-seller-partner-services-tech-at-amazon-4471646111",
+      "url": "https://in.linkedin.com/jobs/view/cloud-native-full-stack-java-developer-at-sap-fioneer-4483887085",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
@@ -322,22 +322,44 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Software Engineer, CX",
-      "company": "NiCE",
-      "location": "Pune City, Maharashtra, India",
+      "title": "Java Back End Developer",
+      "company": "BNP Paribas",
+      "location": "Bengaluru, Karnataka, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-cx-at-nice-4501142987",
+      "url": "https://in.linkedin.com/jobs/view/java-back-end-developer-at-bnp-paribas-4490589859",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
       "source": "LinkedIn"
     },
     {
-      "title": "Software Engineer, Back End",
-      "company": "PayPal",
+      "title": "Software Development Engineer, Alexa Connections",
+      "company": "Amazon",
       "location": "Chennai, Tamil Nadu, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/software-engineer-back-end-at-paypal-4505183387",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-alexa-connections-at-amazon-4485217407",
+      "posted": "Recently",
+      "level": "entry",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Software Engineer III - Java Full Stack",
+      "company": "JPMorganChase",
+      "location": "Bengaluru, Karnataka, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-full-stack-at-jpmorganchase-4485302230",
+      "posted": "Recently",
+      "level": "mid",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Software Engineer, CX",
+      "company": "NiCE",
+      "location": "Pune City, Maharashtra, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-cx-at-nice-4501142987",
       "posted": "Recently",
       "level": "entry",
       "type": "Full-time",
