@@ -1,6 +1,6 @@
 {
-  "updated": "28 Dec 2026, 08:34 AM IST",
-  "count": 30,
+  "updated": "29 Dec 2026, 08:39 AM IST",
+  "count": 33,
   "jobs": [
     {
       "title": "Software Development Engineer",
@@ -278,6 +278,17 @@
       "source": "LinkedIn"
     },
     {
+      "title": "Software Development Engineer, Alexa Connections",
+      "company": "Amazon",
+      "location": "Chennai, Tamil Nadu, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-development-engineer-alexa-connections-at-amazon-4485217407",
+      "posted": "Recently",
+      "level": "entry",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
       "title": "Software Development Engineer II, Seller Partner Services Tech",
       "company": "Amazon",
       "location": "Bengaluru, Karnataka, India",
@@ -289,13 +300,13 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Cloud Native Full stack Java Developer",
-      "company": "SAP Fioneer",
-      "location": "Pune Division, Maharashtra, India",
+      "title": "Software Engineer III - Java Backend, Microservices & Payments",
+      "company": "JPMorganChase",
+      "location": "Bengaluru, Karnataka, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/cloud-native-full-stack-java-developer-at-sap-fioneer-4483887085",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-backend-microservices-payments-at-jpmorganchase-4506832211",
       "posted": "Recently",
-      "level": "entry",
+      "level": "mid",
       "type": "Full-time",
       "source": "LinkedIn"
     },
@@ -322,13 +333,35 @@
       "source": "LinkedIn"
     },
     {
-      "title": "Java Back End Developer",
-      "company": "BNP Paribas",
-      "location": "Bengaluru, Karnataka, India",
+      "title": "Software Engineer III - Java FSD",
+      "company": "JPMorganChase",
+      "location": "Mumbai, Maharashtra, India",
       "description": "",
-      "url": "https://in.linkedin.com/jobs/view/java-back-end-developer-at-bnp-paribas-4490589859",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-iii-java-fsd-at-jpmorganchase-4506827449",
+      "posted": "Recently",
+      "level": "mid",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Software Engineer, CX",
+      "company": "NiCE",
+      "location": "Pune City, Maharashtra, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-cx-at-nice-4501142987",
       "posted": "Recently",
       "level": "entry",
+      "type": "Full-time",
+      "source": "LinkedIn"
+    },
+    {
+      "title": "Software Engineer/Senior Software Engineer [Java/JEE]",
+      "company": "Citrus Informatics (India) Pvt Ltd",
+      "location": "Kochi, Kerala, India",
+      "description": "",
+      "url": "https://in.linkedin.com/jobs/view/software-engineer-senior-software-engineer-java-jee-at-citrus-informatics-india-pvt-ltd-4404798296",
+      "posted": "Recently",
+      "level": "senior",
       "type": "Full-time",
       "source": "LinkedIn"
     }
